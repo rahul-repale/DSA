@@ -8,4 +8,4 @@ def InsertionSort(l): # O(n**2) time
 
 # it is good for short arrays
 
-print(InsertionSort(list(range(5000))))
+print(InsertionSort(list(range(10000,0,-1))))
