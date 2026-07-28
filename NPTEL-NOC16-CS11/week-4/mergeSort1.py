@@ -1,3 +1,5 @@
+from randomize import a
+
 def merge(l, r):
   (c, m, n) = ([], len(l), len(r))
   (i, j) = (0, 0)
@@ -29,5 +31,5 @@ def mergeSort(a, l, r):
 
   return merge(left, right)
 
-arr = list(range(10000, 0, -1))
-mergeSort(arr, 0, len(arr))
+arr = list(range(100000, 0, -1))
+mergeSort(a, 0, len(a))

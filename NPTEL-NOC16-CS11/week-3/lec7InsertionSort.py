@@ -1,3 +1,5 @@
+from randomize import a
+
 def InsertionSort(l): # O(n**2) time
   for sliceEnd in range(len(l)):
     pos = sliceEnd
@@ -6,6 +8,5 @@ def InsertionSort(l): # O(n**2) time
       pos = pos - 1
   return l
 
-# it is good for short arrays
-
-print(InsertionSort(list(range(10000,0,-1))))
+# it is good for short arrays and sorted arrays
+InsertionSort(a)
