@@ -1,0 +1,6 @@
+fh = open("a.txt", "r")
+kh = open("a.txt", "w")
+kh.write("I am Rahul")
+kh.close()
+print(fh.read(), end="")
+fh.close()
